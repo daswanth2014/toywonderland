@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>toys</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        .navbar {
+            background-color: #9810FA;
+        }
+
+        .nav-link {
+            color: white;
+            margin-right: 10px;
+        }
+
+        .btn-custom {
+            background-color: #8EF1FF;
+            color: white;
+            margin-right: 70px;
+
+        }
+
+        .btn-login {
+            background-color: red;
+            color: white;
+        }
+
+        .hero-section {
+
+            padding: 50px 20px;
+            background-color: #c6befa;
+            color: #4F39F6;
+        }
+
+        .hero-section h2 {
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+
+        .text {
+            color: #0ec7e0;
+            font-size: 30px;
+        }
+
+        body {
+            background: #f5f7fb;
+        }
+
+        .toy-card {
+            border-radius: 20px;
+            overflow: hidden;
+            background: #fff;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+        }
+
+        .toy-img {
+            position: relative;
+
+
+        }
+
+        .toy-img img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+
+        }
+
+        .age-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #22c1a1;
+            color: #fff;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .price {
+            background: #5a67ff;
+            color: #fff;
+            padding: 10px 16px;
+            border-radius: 16px;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        .tag {
+            background: #eef1ff;
+            color: #5a67ff;
+            font-size: 12px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            margin-right: 6px;
+            display: inline-block;
+        }
+
+        .add-btn {
+            background: #22c1a1;
+            color: #fff;
+            border-radius: 14px;
+            padding: 10px 18px;
+            border: none;
+        }
+
+        .mt-3grey{
+            background-color: rgb(237, 201, 207);
+        }
+
+        .blue {
+            background-color: rgb(170, 209, 234);
+        }
+
+        .lav {
+            background-color: rgb(170, 170, 239);
+        }
+
+        .orange {
+            background-color: rgb(243, 212, 154);
+        }
+
+        .green {
+            background-color: #a5dacf;
+        }
+
+        .red {
+            background-color: rgb(240, 188, 188);
+        }
+         .card {
+      
+      border-radius: 10px;
+    }
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+    .border{
+        background-color: #d9bced;
+    }
+    .card-body{
+        background-color: white;
+        color: blueviolet;
+    }
+     .feature-box {
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+            background-color:white;         
+        }
+        .feature-icon {
+            font-size: 2rem;
+        }
+        .border1{
+            background-color:rgb(148, 207, 243) ;
+        }
+         .hero-banner {
+      background-color: #4F39F6;               
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+      border-radius: 10px;
+    }
+    .hero-banner h2 {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    .hero-banner p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+    .newsletter-section {
+    background-color: hwb(242 54% 5% / 0.368);        
+      color: white;
+      padding: 15px;
+      text-align: center;
+      border-radius: 0 0 10px 10px;
+    }
+    .footer {
+  background: linear-gradient(135deg, #4f5bff, #3f8cff);
+  color: #fff;
+}
+.footer a {
+  color: #e0e6ff;
+  text-decoration: none;
+}
+.footer a:hover {
+  color: #fff;
+}
+.footer .icon-circle {
+  width: 36px;
+  height: 36px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  font-size: 14px;
+}
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand text-white" href="#">
+                <img src="toy images-20260102T093620Z-3-001/toy images/yellowstar.png" alt="logo" width="30"
+                    height="30"> <span class="text-center">Toy</span> <br>Wonderland<br>Learn.Play.grow
+            </a>
+            <div class="ms-auto ">
+                <a class="btn btn-custom border rounded-pill" href="home.html">Home</a>
+                <a class="btn btn-custom border rounded-pill" href="about.html">About Us</a>
+                <a class="btn btn-custom border rounded-pill" href="ourtoys.html">Ourtoys</a>"
+                <a class="btn btn-custom border rounded-pill" href="subscriabe.html">Subscribe</a>
+                <a class="btn btn-custom border rounded-pill" href="contact.html">Contact</a>
+                <a class="btn btn-custom" href="cart.html"><i class='bx bx-cart-alt' style='color:#171818'></i></a>
+
+                <a class="btn btn-login " href="login.html">Login</a>
+
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-section mt-4 rounded-4">
+        <h2>⭐Our Amazing Toy Collection ⭐<span class="text-end "><img
+                    src="toy images-20260102T093620Z-3-001/toy images/brownbear.png" alt="" width="50"
+                    height="50"></span></h2>
+        <p><img src="toy images-20260102T093620Z-3-001/toy images/archery.png" alt="">Discover educational toys that
+            make learning fun! All toys are designed for children under 12 years.</p>
+
+    </div>
+    <span class="text">9 Toys Found</span>
+    <div class="container py-5">
+        <div class="row g-4">
+
+
+            <div class="col-lg-4 col-md-6">
+                <div class="toy-card p-3">
+                    <div class="toy-img">
+                        <img src="toy images-20260102T093620Z-3-001/toy images/Raiinbow.png" alt="">
+                        <span class="age-badge">3–8 years</span>
+                    </div>
+
+                    <div class="mt-3 grey">
+                        <span class="tag">Building</span>
+                        <h5 class="mt-2">Rainbow Building Blocks</h5>
+                        <p class="text-muted small">
+                            Colorful blocks to boost creativity and motor skills
+                        </p>
+
+                        <div class="mb-3">
+                            <span class="tag">Creativity</span>
+                            <span class="tag">Motor Skills</span>
+                            <span class="tag">Problem Solving</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="price">$29.99</span>
+                           <a href="cart.html"> <button class="add-btn">
+                                <i class="bi bi-cart"></i> Add
+                            </button></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-lg-4 col-md-6">
+                <div class="toy-card p-3">
+                    <div class="toy-img">
+                        <img src="toy images-20260102T093620Z-3-001/toy images/megapuzzle.png" alt="">
+                        <span class="age-badge">5–10 years</span>
+                    </div>
+
+                    <div class="mt-3 blue">
+                        <span class="tag">Puzzle</span>
+                        <h5 class="mt-2">Mega Puzzle Challenge</h5>
+                        <p class="text-muted small">
+                            100-piece puzzles for brain development
+                        </p>
+
+                        <div class="mb-3">
+                            <span class="tag">Logic</span>
+                            <span class="tag">Patience</span>
+                            <span class="tag">Visual Recognition</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="price">$24.99</span>
+                           <a href="cart.html"> <button class="add-btn">
+                                <i class="bi bi-cart"></i> Add
+                            </button></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-lg-4 col-md-6">
+                <div class="toy-card p-3">
+                    <div class="toy-img">
+                        <img src="toy images-20260102T093620Z-3-001/toy images/game.png" alt="">
+                        <span class="age-badge">6–12 years</span>
+                    </div>
+
+                    <div class="mt-3 lav">
+                        <span class="tag">Brain Games</span>
+                        <h5 class="mt-2">Brain Teaser Set</h5>
+                        <p class="text-muted small">
+                            Collection of mind-bending brain games
+                        </p>
+
+                        <div class="mb-3">
+                            <span class="tag">Critical Thinking</span>
+                            <span class="tag">Memory</span>
+                            <span class="tag">Focus</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="price">$34.99</span>
+                           <a href="cart.html"> <button class="add-btn">
+                                <i class="bi bi-cart"></i> Add
+                            </button></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="toy-card p-3">
+                    <div class="toy-img">
+                        <img src="toy images-20260102T093620Z-3-001/toy images/Container (22).png" alt="">
+                        <span class="age-badge">6–12 years</span>
+                    </div>
+
+                    <div class="mt-3 orange">
+                        <span class="tag">Activity</span>
+                        <h5 class="mt-2">Activity Adventure kid</h5>
+                        <p class="text-muted small">
+                            multi activity-set for endless fun and learning
+                        </p>
+
+                        <div class="mb-3">
+                            <span class="tag">Cooradtion</span>
+                            <span class="tag">creativity</span>
+                            <span class="tag">social skills</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="price">$39.99</span>
+                            <button class="add-btn">
+                                <i class="bi bi-cart"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="toy-card p-3">
+                    <div class="toy-img">
+                        <img src="toy images-20260102T093620Z-3-001/toy images/megapuzzle.png" alt="">
+                        <span class="age-badge">6–12 years</span>
+                    </div>
+
+                    <div class="mt-3 green">
+                        <span class="tag">Educational</span>
+                        <h5 class="mt-2">Learning Games Bundle</h5>
+                        <p class="text-muted small">
+                            educational games learning fun
+                        </p>
+
+                        <div class="mb-3">
+                            <span class="tag">Math</span>
+                            <span class="tag">Reading</span>
+                            <span class="tag">Science</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="price">$44.99</span>
+                            <button class="add-btn">
+                                <i class="bi bi-cart"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="toy-card p-3">
+                    <div class="toy-img">
+                        <img src="toy images-20260102T093620Z-3-001/toy images/creativecolour.png" alt="">
+                        <span class="age-badge">6–12 years</span>
+                    </div>
+
+                    <div class="mt-3 red">
+                        <span class="tag">creative</span>
+                        <h5 class="mt-2">creative colour toys</h5>
+                        <p class="text-muted small">
+                            vibrant toys for artistic expression
+                        </p>
+
+                        <div class="mb-3">
+                            <span class="tag">art</span>
+                            <span class="tag">Expression</span>
+                            <span class="tag">Fine Motor</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="price">$27.99</span>
+                            <button class="add-btn">
+                                <i class="bi bi-cart"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="toy-card p-3">
+                    <div class="toy-img">
+                        <img src="toy images-20260102T093620Z-3-001/toy images/creativecolour.png" alt="">
+                        <span class="age-badge">3–8 years</span>
+                    </div>
+
+                    <div class="mt-3">
+                        <span class="tag">Educational</span>
+                        <h5 class="mt-2">STEM Learning Lab</h5>
+                        <p class="text-muted small">
+                            science experiments for curious mind
+                        </p>
+
+                        <div class="mb-3">
+                            <span class="tag">science</span>
+                            <span class="tag">Logic</span>
+                            <span class="tag">Discovery</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="price">$29.99</span>
+                            <button class="add-btn">
+                                <i class="bi bi-cart"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-lg-4 col-md-6">
+                <div class="toy-card p-3">
+                    <div class="toy-img">
+                        <img src="toy images-20260102T093620Z-3-001/toy images/Raiinbow.png" alt="">
+                        <span class="age-badge">5–10 years</span>
+                    </div>
+
+                    <div class="mt-3 blue">
+                        <span class="tag">Buliding</span>
+                        <h5 class="mt-2">shape shorter deluxe</h5>
+                        <p class="text-muted small">
+                            perfect for recongiztion
+                        </p>
+
+                        <div class="mb-3">
+                            <span class="tag">shapes</span>
+                            <span class="tag">colours</span>
+                            <span class="tag">motor skills</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="price">$24.99</span>
+                            <button class="add-btn">
+                                <i class="bi bi-cart"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-lg-4 col-md-6">
+                <div class="toy-card p-3">
+                    <div class="toy-img">
+                        <img src="toy images-20260102T093620Z-3-001/toy images/brain.png" alt="">
+                        <span class="age-badge">6–12 years</span>
+                    </div>
+
+                    <div class="mt-3 lav">
+                        <span class="tag">Brain Games</span>
+                        <h5 class="mt-2">Memory Match Master</h5>
+                        <p class="text-muted small">
+                            Boost memory fun with games
+                        </p>
+
+                        <div class="mb-3">
+                            <span class="tag">Memory</span>
+                            <span class="tag">Recongation</span>
+                            <span class="tag">Focus</span>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="price">$22.99</span>
+                            <button class="add-btn">
+                                <i class="bi bi-cart"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container text-center mt-5 border rounded-4">
+    <h2>🍀 Fun Riddles for Smart Kids! 🍀</h2>
+    <div class="row mt-4 ">
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <div class="card-body border rounded-4">
+            <h5 class="card-title">What has keys but no locks?</h5>
+            <button class="btn btn-custom ">😊 Show Answer</button>
+            <p class="mt-2 text-success">A piano!</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <div class="card-body border rounded-4">
+            <h5 class="card-title">I'm tall when I'm young, and short when I'm old. What am I?</h5>
+            <button class="btn btn-custom">😊 Show Answer</button>
+            <p class="mt-2 text-success">A candle!</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <div class="card-body border rounded-4">
+            <h5 class="card-title">What has hands but can't clap?</h5>
+            <button class="btn btn-custom">😊Show Answer</button>
+            <p class="mt-2 text-success">A clock!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row mt-3pink">
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <div class="card-body border rounded-4">
+            <h5 class="card-title">What gets wetter the more it dries?</h5>
+            <button class="btn btn-custom">😊 Show Answer</button>
+            <p class="mt-2 text-success">A towel!</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <div class="card-body  border rounded-4">
+            <h5 class="card-title">What has a face and two hands but no arms or legs?</h5>
+            <button class="btn btn-custom">😊 Show Answer</button>
+            <p class="mt-2 text-success">A clock!</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <div class="card-body border rounded-4">
+            <h5 class="card-title">What can you catch but never throw?</h5>
+            <button class="btn btn-custom">😊Show Answer</button>
+            <p class="mt-2 text-success">A cold!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container py-5 mt-5 border1 rounded-4" >
+        <h2 class="text-center">Why Our Toys? ⭐</h2>
+        <div class="row mt-4">
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <div class="feature-icon">🧠</div>
+                    <p class="mt-2">Brain Development</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <div class="feature-icon text-success">✔️</div>
+                    <p class="mt-2">Safety Tested</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <div class="feature-icon">🌱</div>
+                    <p class="mt-2">Eco-Friendly</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <div class="feature-icon">🎓</div>
+                    <p class="mt-2">Expert Designed</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container my-4">
+    <div class="hero-banner">
+      <div class="mb-3">
+        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="white" viewBox="0 0 24 24">
+          <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+        </svg>
+      </div>
+      <h2>Ready to Start the Adventure?</h2>
+      <p>Join thousands of parents who trust *ToyWonderland* for their children's development</p>
+      <button class="btn btn-light btn-lg">Shop Now 🧸</button>
+    </div>
+    </div>
+        </div>
+    <div class="newsletter-section">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <p><strong>Subscribe to Our Newsletter</strong><br>Get updates on new toys, special offers, and parenting tips!</p>
+        </div>
+        <div class="col-md-6">
+          <form class="d-flex">
+            <input type="email" class="form-control me-2" placeholder="Enter your email">
+            <button type="submit" class="btn btn-light">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+<footer class="footer pt-5">
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- Brand -->
+      <div class="col-lg-4 col-md-6">
+        <h4 class="fw-bold">ToyWonderland</h4>
+        <p class="small mt-3">
+          Making learning fun for children under<br> 12.  
+          Quality educational toys that inspire<br> creativity and growth.
+        </p>
+
+        <div class="d-flex gap-3 mt-3">
+          <div class="icon-circle"><i class='bx bxl-facebook-circle' style='color:#1111d9'  ></i></div>
+          <div class="icon-circle"><i class='bx bxl-instagram'></i></div>
+          <div class="icon-circle"><i class='bx bxl-twitter'></i></div>
+          <div class="icon-circle"><i class='bx bxl-youtube'></i></div>
+        </div>
+        
+      </div>
+      
+        
+    
+    
+
+      <!-- Quick Links -->
+      <div class="col-lg-2 col-md-6">
+        <h6 class="fw-semibold fs-4">Quick Links</h6>
+        <ul class="list-unstyled mt-3 small">
+          <li class="mb-2">› <a href="#">Home</a></li>
+          <li class="mb-2">› <a href="#">About Us</a></li>
+          <li class="mb-2">› <a href="#">Our Toys</a></li>
+          <li class="mb-2">› <a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Categories -->
+      <div class="col-lg-2 col-md-6">
+        <h6 class="fw-semibold fs-4">Categories</h6>
+        <ul class="list-unstyled mt-3 small">
+          <li class="mb-2">› <a href="#">Building Toys</a></li>
+          <li class="mb-2">› <a href="#">Puzzles</a></li>
+          <li class="mb-2">› <a href="#">Brain Games</a></li>
+          <li class="mb-2">› <a href="#">Educational</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-lg-4 col-md-6">
+        <h6 class="fw-semibold fs-4">Contact Us</h6>
+        <ul class="list-unstyled mt-3 small">
+          <li class="mb-2">
+            <i class="bi bi-envelope me-2"></i> support@toywonderland.com
+          </li>
+          <li class="mb-2">
+            <i class="bi bi-telephone me-2"></i> +1 (555) 123-4567
+          </li>
+          <li class="mb-2">
+            <i class="bi bi-geo-alt me-2"></i>
+            123 Learning Street, Fun City, FC 12345
+          </li>
+        </ul>
+
+        <ul class="list-inline  small mt-3" ><span class="fs-3">Customer support</span><br>
+          <li class="list-inline-item"><a href="#">• FAQ</a></li><br>
+          <li class="list-inline-item">•</li>
+          <li class="list-inline-item"><a href="#">Shipping Info</a></li><br>
+          <li class="list-inline-item">•</li>
+          <li class="list-inline-item"><a href="#">Returns</a></li><br>
+          <li class="list-inline-item">•</li>
+          <li class="list-inline-item"><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom text-center py-3 mt-4">
+      © 2024 ToyWonderland. All rights reserved. · Made with ❤️ for kids
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+                crossorigin="anonymous"></script>
+</body>
+
+</html>

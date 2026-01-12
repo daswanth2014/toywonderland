@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>payment</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <style>
+     .navbar {
+      background-color: #9810FA;
+    }
+
+    .nav-link {
+      color: white;
+      margin-right: 10px;
+    }
+
+    .btn-custom {
+      background-color: #8EF1FF;
+      color: white;
+      margin-right: 70px;
+
+    }
+
+    .btn-login {
+      background-color: red;
+      color: white;
+    }
+
+    .color {
+      background-color: #59f3c0;
+      color: #08de0b;
+      padding: 20px;
+
+    }
+    .card-box{
+  border-radius:20px;
+}
+.payment-card{
+  background:linear-gradient(135deg,#8e2de2,#ff416c);
+  color:#fff;
+  border-radius:15px;
+}
+.summary-card{
+  background:linear-gradient(135deg,#f3d58a,#efa0db);
+  border-radius:20px;
+}
+.confirm-btn{
+  background:#28a745;
+  color:#fff;
+  border-radius:15px;
+}
+input{
+  border-radius:12px !important;
+}
+ .footer {
+            background: linear-gradient(135deg, #2b024e, #3f8cff);
+            color: #fff;
+        }
+
+        .footer a {
+            color: #e0e6ff;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: #fff;
+        }
+
+        .footer .icon-circle {
+            width: 36px;
+            height: 36px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 14px;
+        }
+    </style>
+    </head>
+
+<body>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand text-white" href="#">
+        <img src="toy images-20260102T093620Z-3-001/toy images/yellowstar.png" alt="logo" width="30" height="30"> <span
+          class="text-center">Toy</span> <br>Wonderland<br>Learn.Play.grow
+      </a>
+      <div class="ms-auto ">
+        <a class="btn btn-custom border rounded-pill" href="home.html">Home</a>
+        <a class="btn btn-custom border rounded-pill" href="about.html">About Us</a>
+        <a class="btn btn-custom border rounded-pill" href="ourtoys.html">Ourtoys</a>"
+        <a class="btn btn-custom border rounded-pill" href="subscriabe.html">Subscribe</a>
+        <a class="btn btn-custom border rounded-pill" href="contact.html">Contact</a>
+        <a class="btn btn-custom" href="cart.html"><i class='bx bx-cart-alt' style='color:#171818'></i></a>
+
+        <a class="btn btn-login  " href="login.html">Login</a>
+
+      </div>
+    </div>
+  </nav>
+
+  <div class="container color my-4 color rounded-5">
+    <h3><i class='bx bx-lock-alt' style='color:#9ae781'  ></i>Secure Payment<i class='bx bxs-lock-alt' style='color:#e5e71b'  ></i></h3>
+        
+  </div>
+   <div class="row g-4">
+
+    <!-- LEFT FORM -->
+    <div class="col-lg-8">
+
+      <!-- SHIPPING -->
+      <div class="card card-box p-4 mb-4">
+        <h6 class="fw-bold text-primary mb-3">① Shipping Information</h6>
+
+        <div class="mb-3">
+          <label class="form-label">Email address</label>
+          <input type="email" class="form-control" placeholder="you@email.com">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Delivery Address</label>
+          <input type="text" class="form-control" placeholder="Enter your full address">
+        </div>
+      </div>
+
+      <!-- PAYMENT -->
+      <div class="card card-box p-4">
+        <h6 class="fw-bold text-primary mb-3">② Payment Details</h6>
+
+        <div class="payment-card p-4 mb-4">
+          <small>Card Number</small>
+          <h5>** ** ** 1234</h5>
+          <div class="d-flex justify-content-between">
+            <small>CARD HOLDER</small>
+            <small>MM/YY</small>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label class="form-label">Cardholder Name</label>
+            <input type="text" class="form-control" placeholder="Name on card">
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <label class="form-label">Card Number</label>
+            <input type="text" class="form-control" placeholder="1234 5678 9012 3456">
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <label class="form-label">Expiry Date</label>
+            <input type="text" class="form-control" placeholder="MM/YY">
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <label class="form-label">CVV</label>
+            <input type="text" class="form-control" placeholder="123">
+          </div>
+        </div>
+
+       <a href="paycomplete.html"> <button class="btn confirm-btn w-100 py-3 fw-bold">
+          🔒 Confirm Payment – $19.99
+        </button></a>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SUMMARY -->
+    <div class="col-lg-4">
+      <div class="summary-card p-4">
+        <h6 class="fw-bold mb-3">📦 Order Summary</h6>
+
+        <div class="d-flex align-items-center gap-3 mb-3 bg-white rounded p-2">
+          <img src="toy images-20260102T093620Z-3-001/toy images/Raiinbow.png" class="rounded" width="50" height="50">
+          <div>
+            <small class="fw-bold">Shape Sorter Deluxe</small><br>
+            <small>$19.99</small>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-between">
+          <span>Subtotal</span>
+          <span>$19.99</span>
+        </div>
+        <div class="d-flex justify-content-between">
+          <span>Shipping</span>
+          <span class="text-success">FREE</span>
+        </div>
+
+        
+
+        <div class="d-flex justify-content-between fw-bold">
+          <span>Total</span>
+          <span>$19.99</span>
+        </div>
+        <hr>
+        <div class="mt-3 small">🔒 securessl Encryption</div><br>
+        <div class="small"> 🎁Free Gift Wrapping</div>
+      </div>
+    </div>
+   </div>
+   <footer class="footer pt-5 mt-4">
+        <div class="container">
+            <div class="row gy-4">
+
+
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="fw-bold">ToyWonderland</h4>
+                    <p class="small1 mt-3">
+                        Making learning fun for children under<br> 12.
+                        Quality educational toys that inspire<br> creativity and growth.
+                    </p>
+
+                    <div class="d-flex gap-3 mt-3">
+                        <div class="icon-circle"><i class='bx bxl-facebook-circle' style='color:#1111d9'></i></div>
+                        <div class="icon-circle"><i class='bx bxl-instagram'></i></div>
+                        <div class="icon-circle"><i class='bx bxl-twitter'></i></div>
+                        <div class="icon-circle"><i class='bx bxl-youtube'></i></div>
+                    </div>
+
+                </div>
+
+
+
+
+
+
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-semibold fs-4">Quick Links</h6>
+                    <ul class="list-unstyled mt-3 small">
+                        <li class="mb-2">› <a href="#">Home</a></li>
+                        <li class="mb-2">› <a href="#">About Us</a></li>
+                        <li class="mb-2">› <a href="#">Our Toys</a></li>
+                        <li class="mb-2">› <a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-semibold fs-4">Categories</h6>
+                    <ul class="list-unstyled mt-3 small">
+                        <li class="mb-2">› <a href="#">Building Toys</a></li>
+                        <li class="mb-2">› <a href="#">Puzzles</a></li>
+                        <li class="mb-2">› <a href="#">Brain Games</a></li>
+                        <li class="mb-2">› <a href="#">Educational</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="fw-semibold fs-4">Contact Us</h6>
+                    <ul class="list-unstyled mt-3 small">
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i> support@toywonderland.com
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone me-2"></i> +1 (555) 123-4567
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt me-2"></i>
+                            123 Learning Street, Fun City, FC 12345
+                        </li>
+                    </ul>
+
+                    <ul class="list-inline  small mt-3"><span class="fs-3 text-white">Customer support</span><br>
+                        <li class="list-inline-item"><a href="#">• FAQ</a></li><br>
+                        <li class="list-inline-item">•</li>
+                        <li class="list-inline-item"><a href="#">Shipping Info</a></li><br>
+                        <li class="list-inline-item">•</li>
+                        <li class="list-inline-item"><a href="#">Returns</a></li><br>
+                        <li class="list-inline-item">•</li>
+                        <li class="list-inline-item"><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom text-center py-3 mt-4">
+                © 2024 ToyWonderland. All rights reserved. · Made with ❤️ for kids
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</body>
+</html>

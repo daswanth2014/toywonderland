@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>paycomplete</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <style>
+    .navbar {
+      background-color: #9810FA;
+    }
+
+    .nav-link {
+      color: white;
+      margin-right: 10px;
+    }
+
+    .btn-custom {
+      background-color: #8EF1FF;
+      color: white;
+      margin-right: 70px;
+
+    }
+
+    .btn-login {
+      background-color: red;
+      color: white;
+    }
+
+    .success-icon {
+      width: 100px;
+      height: 100px;
+      background: #28c76f;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: auto;
+    }
+
+    .success-icon i {
+      font-size: 50px;
+      color: #fff;
+    }
+
+    .step-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 18px;
+    }
+    .text1{
+      color: #9810FA;
+    }
+    .violet{
+      color: #480776;
+    }
+    .text-center{
+color: #480776;
+    }
+    .text2{
+      color: #9810FA;
+    }
+    .btn1{
+      background-color: #9810FA;
+    }
+     
+        .desktop-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+            background-color:         
+        }
+        .icon {
+            text-align: center;
+        }
+        .icon img {
+            width: 50px;
+            height: 50px;
+        }
+        .footer {
+            background: linear-gradient(135deg, #2b024e, #3f8cff);
+            color: #fff;
+        }
+
+        .footer a {
+            color: #e0e6ff;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: #fff;
+        }
+
+        .footer .icon-circle {
+            width: 36px;
+            height: 36px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 14px;
+        }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand text-white" href="#">
+        <img src="toy images-20260102T093620Z-3-001/toy images/yellowstar.png" alt="logo" width="30" height="30"> <span
+          class="text-center">Toy</span> <br>Wonderland<br>Learn.Play.grow
+      </a>
+      <div class="ms-auto ">
+        <a class="btn btn-custom border rounded-pill" href="home.html">Home</a>
+        <a class="btn btn-custom border rounded-pill" href="about.html">About Us</a>
+        <a class="btn btn-custom border rounded-pill" href="ourtoys.html">Ourtoys</a>"
+        <a class="btn btn-custom border rounded-pill" href="subscriabe.html">Subscribe</a>
+        <a class="btn btn-custom border rounded-pill" href="contact.html">Contact</a>
+        <a class="btn btn-custom" href="cart.html"><i class='bx bx-cart-alt' style='color:#171818'></i></a>
+
+        <a class="btn btn-login  " href="login.html">Login</a>
+
+      </div>
+    </div>
+  </nav>
+
+
+
+
+
+
+
+
+  <div class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-6">
+
+        <div class="card shadow-lg border-0 rounded-4 text-center p-4">
+
+          
+          <div class="success-icon mb-3">
+            <span class="fs-5">✅</span>
+            
+          </div>
+
+          <h3 class="fw-bold text-primary">
+            Payment Successful! 🎈
+          </h3>
+          <p class="text1  ">
+            Yay! Your order has been confirmed and is on its way!
+          </p>
+
+          
+          <div class="bg-light rounded-3 py-2 px-3 d-inline-block mb-4 violet">
+            <small class="text2">Order Number</small>
+            <div class="fw-semibold">TW-JP01DV4889</div>
+          </div>
+
+          
+          <div class="row g-3 mb-4">
+            <div class="col-4">
+              <div class="bg-primary bg-opacity-10 p-3 rounded-3">
+               <i class='bx bx-envelope' style='color:#9f9cec'  ></i>
+                <p class="small mt-2 mb-0">Confirmation email sent</p>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="bg-secondary bg-opacity-10 p-3 rounded-3">
+                <i class='bx bx-checkbox-checked'></i>
+                <p class="small mt-2 mb-0">Tracking available soon</p>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="bg-success bg-opacity-10 p-3 rounded-3">
+                <i class='bx bxs-truck'></i>
+                <p class="small mt-2 mb-0">Delivery in 3–5 days</p>
+              </div>
+            </div>
+          </div>
+
+        
+          <div class="text-center mb-4">
+            <h6 class="fw-semibold mb-3">What happens next?</h6>
+
+            <div class="d-flex align-items-center mb-2">
+              <div class="step-icon bg-success me-3">✅</i></div>
+              <div>
+                <strong>Order Confirmed</strong><br>
+                <small class="text2">We’ve received your order</small>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center mb-2">
+              <div class="step-icon bg-primary me-3">2</i></div>
+              <div>
+                <strong>Preparing Shipment</strong><br>
+                <small class="text2">Items are being packed</small>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center mb-2">
+              <div class="step-icon bg-info me-3">3</i></div>
+              <div>
+                <strong>On the Way</strong><br>
+                <small class="text2">Tracking will be shared</small>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center">
+              <div class="step-icon bg-warning me-3">4</i></div>
+              <div>
+                <strong>Delivered</strong><br>
+                <small class="text2">Enjoy your purchase!</small>
+              </div>
+            </div>
+          </div>
+
+          
+          <a href="ourtoys.html" class="btn1 btn btn-lg rounded-pill px-4">
+            <i class="bi bi-bag me-2"></i>Continue Shopping</a>
+          <p class="small text3 mt-3">
+            Thank you for shopping at<strong>Toy Wonderland</strong><br>
+            Where Learning Meets fun.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="desktop-icons">
+        <div class="icon">
+            <img src="toy images-20260102T093620Z-3-001/toy images/gift.png" alt="Gift">
+        </div>
+        <div class="icon">
+            <img src="toy images-20260102T093620Z-3-001/toy images/brownbear.png" alt="Teddy Bear">
+        </div>
+        <div class="icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" fill="yellow" class="bi bi-palette" viewBox="0 0 16 16">
+  <path d="M8 5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m4 3a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M5.5 7a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m.5 6a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/>
+  <path d="M16 8c0 3.15-1.866 2.585-3.567 2.07C11.42 9.763 10.465 9.473 10 10c-.603.683-.475 1.819-.351 2.92C9.826 14.495 9.996 16 8 16a8 8 0 1 1 8-8m-8 7c.611 0 .654-.171.655-.176.078-.146.124-.464.07-1.119-.014-.168-.037-.37-.061-.591-.052-.464-.112-1.005-.118-1.462-.01-.707.083-1.61.704-2.314.369-.417.845-.578 1.272-.618.404-.038.812.026 1.16.104.343.077.702.186 1.025.284l.028.008c.346.105.658.199.953.266.653.148.904.083.991.024C14.717 9.38 15 9.161 15 8a7 7 0 1 0-7 7"/>
+</svg>
+        </div>
+        <div class="icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="46" height="46" fill="red" class="bi bi-rocket-takeoff" viewBox="0 0 16 16">
+  <path d="M9.752 6.193c.599.6 1.73.437 2.528-.362s.96-1.932.362-2.531c-.599-.6-1.73-.438-2.528.361-.798.8-.96 1.933-.362 2.532"/>
+  <path d="M15.811 3.312c-.363 1.534-1.334 3.626-3.64 6.218l-.24 2.408a2.56 2.56 0 0 1-.732 1.526L8.817 15.85a.51.51 0 0 1-.867-.434l.27-1.899c.04-.28-.013-.593-.131-.956a9 9 0 0 0-.249-.657l-.082-.202c-.815-.197-1.578-.662-2.191-1.277-.614-.615-1.079-1.379-1.275-2.195l-.203-.083a10 10 0 0 0-.655-.248c-.363-.119-.675-.172-.955-.132l-1.896.27A.51.51 0 0 1 .15 7.17l2.382-2.386c.41-.41.947-.67 1.524-.734h.006l2.4-.238C9.005 1.55 11.087.582 12.623.208c.89-.217 1.59-.232 2.08-.188.244.023.435.06.57.093q.1.026.16.045c.184.06.279.13.351.295l.029.073a3.5 3.5 0 0 1 .157.721c.055.485.051 1.178-.159 2.065m-4.828 7.475.04-.04-.107 1.081a1.54 1.54 0 0 1-.44.913l-1.298 1.3.054-.38c.072-.506-.034-.993-.172-1.418a9 9 0 0 0-.164-.45c.738-.065 1.462-.38 2.087-1.006M5.205 5c-.625.626-.94 1.351-1.004 2.09a9 9 0 0 0-.45-.164c-.424-.138-.91-.244-1.416-.172l-.38.054 1.3-1.3c.245-.246.566-.401.91-.44l1.08-.107zm9.406-3.961c-.38-.034-.967-.027-1.746.163-1.558.38-3.917 1.496-6.937 4.521-.62.62-.799 1.34-.687 2.051.107.676.483 1.362 1.048 1.928.564.565 1.25.941 1.924 1.049.71.112 1.429-.067 2.048-.688 3.079-3.083 4.192-5.444 4.556-6.987.183-.771.18-1.345.138-1.713a3 3 0 0 0-.045-.283 3 3 0 0 0-.3-.041Z"/>
+  <path d="M7.009 12.139a7.6 7.6 0 0 1-1.804-1.352A7.6 7.6 0 0 1 3.794 8.86c-1.102.992-1.965 5.054-1.839 5.18.125.126 3.936-.896 5.054-1.902Z"/>
+</svg>
+        </div>
+    </div>
+     <footer class="footer pt-5 mt-4">
+        <div class="container">
+            <div class="row gy-4">
+
+
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="fw-bold">ToyWonderland</h4>
+                    <p class="small1 mt-3">
+                        Making learning fun for children under<br> 12.
+                        Quality educational toys that inspire<br> creativity and growth.
+                    </p>
+
+                    <div class="d-flex gap-3 mt-3">
+                        <div class="icon-circle"><i class='bx bxl-facebook-circle' style='color:#1111d9'></i></div>
+                        <div class="icon-circle"><i class='bx bxl-instagram'></i></div>
+                        <div class="icon-circle"><i class='bx bxl-twitter'></i></div>
+                        <div class="icon-circle"><i class='bx bxl-youtube'></i></div>
+                    </div>
+
+                </div>
+
+
+
+
+
+
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-semibold fs-4">Quick Links</h6>
+                    <ul class="list-unstyled mt-3 small">
+                        <li class="mb-2">› <a href="#">Home</a></li>
+                        <li class="mb-2">› <a href="#">About Us</a></li>
+                        <li class="mb-2">› <a href="#">Our Toys</a></li>
+                        <li class="mb-2">› <a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-semibold fs-4">Categories</h6>
+                    <ul class="list-unstyled mt-3 small">
+                        <li class="mb-2">› <a href="#">Building Toys</a></li>
+                        <li class="mb-2">› <a href="#">Puzzles</a></li>
+                        <li class="mb-2">› <a href="#">Brain Games</a></li>
+                        <li class="mb-2">› <a href="#">Educational</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="fw-semibold fs-4">Contact Us</h6>
+                    <ul class="list-unstyled mt-3 small">
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i> support@toywonderland.com
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone me-2"></i> +1 (555) 123-4567
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt me-2"></i>
+                            123 Learning Street, Fun City, FC 12345
+                        </li>
+                    </ul>
+
+                    <ul class="list-inline  small mt-3"><span class="fs-3 text-white">Customer support</span><br>
+                        <li class="list-inline-item"><a href="#">• FAQ</a></li><br>
+                        <li class="list-inline-item">•</li>
+                        <li class="list-inline-item"><a href="#">Shipping Info</a></li><br>
+                        <li class="list-inline-item">•</li>
+                        <li class="list-inline-item"><a href="#">Returns</a></li><br>
+                        <li class="list-inline-item">•</li>
+                        <li class="list-inline-item"><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom text-center py-3 mt-4">
+                © 2024 ToyWonderland. All rights reserved. · Made with ❤️ for kids
+            </div>
+        </div>
+    </footer>
+    
+   
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+
+
+</html>
